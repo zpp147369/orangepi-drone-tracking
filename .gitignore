@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local SSH/session files
+orangepi_known_hosts
+*.remote.py
+
+# Runtime files
+*.log
+*.pid
+nohup.out
+
+# Camera calibration raw data (large/binary; manage with Git LFS or DVC)
+calib_imgs/
+calib_imgs_*/
+*.avi
+*.mp4
+
+# Generated calibration outputs
+calib_result*.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
